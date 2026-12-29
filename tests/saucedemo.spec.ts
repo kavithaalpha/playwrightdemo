@@ -14,6 +14,6 @@ await page.locator('.input_error.form_input').nth(1).fill('Veerabadran')
 await page.locator('.input_error.form_input').nth(2).fill('603202')
 await page.locator('#continue').click()
 await page.locator('#finish').click()
-await page.locator('#back-to-products').click()
-test.setTimeout(400_000);
+//await page.locator('#back-to-products').click()
+await page.locator('.btn.btn_primary.btn_small').first().click()
 })
